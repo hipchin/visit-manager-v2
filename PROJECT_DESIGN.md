@@ -1,6 +1,6 @@
 # PROJECT_DESIGN
 
-共通ガイド: `/Users/inoue/LLM/Personal-UI/UI_UX_DESIGN.md`
+共通ガイド: `docs/harness/UI_UX_DESIGN.md`
 
 ## Product
 
